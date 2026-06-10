@@ -1,0 +1,6 @@
+"Customer Register Address","Dirección en el Registro"
+"Registration","Registro"
+"When disabled, Magento keeps its default behavior and address fields
+are not shown on the create account page.","Cuando está deshabilitado, Magento mantiene su comportamiento predeterminado y los campos de dirección no se muestran en la página de creación de cuenta."
+"Show Address Fields on Registration","Mostrar Campos de Dirección en el Registro"
+"Enable to display the address form on the customer registration page.","Active para mostrar el formulario de dirección en la página de registro de cliente."
